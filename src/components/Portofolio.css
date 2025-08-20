@@ -1,0 +1,19 @@
+.big {
+  font-size: 3.5rem !important;
+}
+.darkScreen {
+  background-color: rgba(0, 0, 0, 0.389);
+  width: 100% !important;
+  margin-left: -12px;
+}
+#screen {
+  position: absolute;
+  height: 100%;
+  width: 89%;
+  background-color: #1abc9c95;
+  opacity: 0;
+  transition: all 500ms;
+}
+#screen:hover {
+  opacity: 1;
+}

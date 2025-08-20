@@ -1,0 +1,18 @@
+#star::before{
+    content: "";
+    width: 140px;
+    height: 5px;
+    background-color: black;
+    position: absolute;
+    top: 50%;
+    left: 150%;
+}
+#star::after{
+    content: "";
+    width: 140px;
+    height: 5px;
+    background-color: black ;
+    position: absolute;
+    top: 50%;
+    right: 150%;
+}

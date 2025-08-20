@@ -1,0 +1,21 @@
+#wstar::before{
+    content: "";
+    width: 140px;
+    height: 5px;
+    background-color: white;
+    position: absolute;
+    top: 50%;
+    left: 150%;
+}
+#wstar::after{
+    content: "";
+    width: 140px;
+    height: 5px;
+    background-color: white ;
+    position: absolute;
+    top: 50%;
+    right: 150%;
+}
+#wstar{
+    color: white;
+}

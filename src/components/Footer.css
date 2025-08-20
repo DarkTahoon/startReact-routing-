@@ -1,0 +1,13 @@
+#face {
+  border: solid white 1px;
+  height: 50px;
+  width: 50px;
+}
+#face:hover {
+  background-color: whitesmoke;
+  transition: all 500ms;
+}
+#face:hover #ico {
+  color: black !important;
+  transition: all 500ms;
+}
